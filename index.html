@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Trainer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <header class="header">
+            <h1>typing<span>trainer</span></h1>
+            <p>Проверь свою скорость печати</p>
+        </header>
+
+        <section class="settings">
+            <label for="language">Язык текста:</label>
+
+            <select id="language">
+                <option value="ru">Русский</option>
+                <option value="en">English</option>
+            </select>
+
+            <span class="duration">60 секунд</span>
+        </section>
+
+        <section class="stats">
+            <div class="stat">
+                <span class="stat-label">Скорость</span>
+                <strong id="wpm">0</strong>
+                <span class="stat-unit">WPM</span>
+            </div>
+
+            <div class="stat">
+                <span class="stat-label">Точность</span>
+                <strong id="accuracy">100</strong>
+                <span class="stat-unit">%</span>
+            </div>
+
+            <div class="stat">
+                <span class="stat-label">Время</span>
+                <strong id="time">60</strong>
+                <span class="stat-unit">сек.</span>
+            </div>
+
+            <div class="stat">
+                <span class="stat-label">Рекорд</span>
+                <strong id="best">0</strong>
+                <span class="stat-unit">WPM</span>
+            </div>
+        </section>
+
+        <section class="typing-section">
+            <div id="text-display" class="text-display">
+                Нажми «Начать», чтобы загрузить текст
+            </div>
+
+            <textarea
+                id="typing-input"
+                placeholder="Начни печатать здесь..."
+                disabled
+                spellcheck="false"
+            ></textarea>
+        </section>
+
+        <div class="actions">
+            <button id="start-button">Начать</button>
+            <button id="reset-button" class="secondary-button">
+                Сбросить
+            </button>
+        </div>
+
+        <p id="message" class="message">
+            Результат появится после завершения теста
+        </p>
+    </main>
+
+</body>
+</html>

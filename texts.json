@@ -1,0 +1,12 @@
+{
+    "ru": [
+        "Программирование помогает создавать полезные приложения и решать интересные задачи. Каждый день можно узнавать что-то новое и становиться лучше.",
+        "Изучение JavaScript открывает много возможностей для создания интерактивных сайтов. Главное регулярно практиковаться и не бояться ошибок.",
+        "Хороший программист умеет не только писать код, но и находить простые решения сложных задач."
+    ],
+    "en": [
+        "Programming is the process of creating instructions that computers can understand and execute. Practice makes every developer better.",
+        "Learning JavaScript is a great way to build interactive websites and useful applications. Start small and improve every day.",
+        "A good developer does not stop learning. Every new project is an opportunity to gain experience and improve your skills."
+    ]
+}
